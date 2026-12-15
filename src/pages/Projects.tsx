@@ -4,6 +4,26 @@ import { useNavigate } from 'react-router-dom';
 
 const projects = [
   {
+    id: 'lucid',
+    title: 'Lucid',
+    category: 'AI/ML / Web App',
+    description: 'A voice-based mental health screening web app that combines Whisper transcripts, a fine-tuned two-head MentalBERT classifier and Wav2Vec2 audio features through late fusion, with guided reflections, weekly trends and wellness exercises.',
+    image: '/assets/Lucid.png', // TODO
+    tech: ['React', 'FastAPI', 'MentalBERT', 'PostgreSQL'],
+    github: 'https://github.com/Dalton-Khatri/Lucid', 
+    status: 'Web App',
+  },
+  {
+    id: 'ids',
+    title: 'AI-Driven IDS',
+    category: 'AI/ML / Cybersecurity',
+    description: 'A five-agent intrusion detection system for banking networks built for the Global IME Bank AI/ML Hackathon 2026. Packet, flow and behavior agents are fused by gated correlation before a response agent raises tiered alerts.',
+    image: '/assets/IDS.jpeg', 
+    tech: ['Python', 'XGBoost', 'Isolation Forest', 'Random Forest'],
+    github: 'https://github.com/Dalton-Khatri/AI-Driven-Intrusion-Detection-System', 
+    status: 'Hackathon Prototype',
+  },
+  {
     id: 'e-badapatra',
     title: 'E-Badapatra',
     category: 'C++ & Qt / Chatbot',
@@ -14,6 +34,16 @@ const projects = [
     status: 'Desktop App Prototype',
   },
   {
+    id: 'riskmapper',
+    title: 'RiskMapper Nepal',
+    category: 'GIS / Web App',
+    description: 'A web-based seismic risk dashboard for Kathmandu that visualizes earthquake vulnerability across 32 wards, simulates damage cascades via BFS, computes smart evacuation routes through OSRM, and sends real-time push notifications.',
+    image: '/assets/RiskMapper.png',
+    tech: ['Leaflet.js', 'Node.js', 'OSRM', 'Python'],
+    github: 'https://github.com/Dalton-Khatri/RiskMapper',
+    status: 'Web App',
+  },
+  {
     id: 'freud',
     title: 'Freud',
     category: 'AI/ML / Mobile App',
@@ -22,6 +52,16 @@ const projects = [
     tech: ['Flutter', 'Firebase', 'GPT-Neo', 'Python'],
     github: 'https://github.com/Dalton-Khatri/Freud',
     status: 'Mobile App Prototype',
+  },
+  {
+    id: 'bazaardb',
+    title: 'BazaarDB',
+    category: 'Database / Web App',
+    description: 'A grocery and distributor management system on PostgreSQL connecting stores and suppliers. Features a BCNF-normalized 13-entity schema, ACID sale and delivery transactions, expiry batch tracking and reporting queries.',
+    image: '/assets/BazaarDB.png', 
+    tech: ['PostgreSQL', 'Prisma', 'Node.js', 'Express'],
+    github: 'https://github.com/Dalton-Khatri/BazaarDB', 
+    status: 'Web App',
   },
   {
     id: 'lenden',

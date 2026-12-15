@@ -6,7 +6,7 @@ import { useState, useEffect } from 'react';
 // ─── Data ─────────────────────────────────────────────────────────────────────
 
 interface Objective { number: string; title: string; description: string; }
-interface Feature { emoji: string; title: string; description: string; }
+interface Feature { title: string; description: string; }
 
 interface CaseStudyData {
   id: string;
@@ -39,7 +39,7 @@ const caseStudies: Record<string, CaseStudyData> = {
     category: 'C++ & Qt / Desktop Chatbot',
     year: '2025',
     role: 'Co-Developer',
-    team: ['Aayush K.C.', 'Anurat Niraula', 'Dalton Khatri', 'Siddharth Thapa', 'Tosin Lamichhane'],
+    team: ['Dalton Khatri','Aayush K.C.', 'Anurat Niraula', 'Siddharth Thapa', 'Tosin Lamichhane'],
     tech: ['C++', 'Qt 6.5', 'PostgreSQL', 'SQLite', 'JSON', 'NLP'],
     github: 'https://github.com/Dalton-Khatri/E-Badapatra',
     report: '/assets/E-Badapatra.pdf',
@@ -70,12 +70,12 @@ const caseStudies: Record<string, CaseStudyData> = {
       },
     ],
     features: [
-      { emoji: '💬', title: 'Intent Recognition', description: 'Matches user queries through keyword, partial, and fuzzy matching to handle varied phrasing naturally.' },
-      { emoji: '🗂️', title: 'Dynamic Service Response', description: 'Retrieves info from Ministries → Offices → Services → Documents hierarchy, including fees and requirements.' },
-      { emoji: '📋', title: 'Conversation History', description: 'Saves chat history in SQLite for fast access and JSON for backups, users can revisit or delete chats anytime.' },
-      { emoji: '🕐', title: 'Office Hour Awareness', description: 'Checks real-time day and time to answer questions about office availability, including special closures.' },
-      { emoji: '🔢', title: 'Numbered Options', description: 'Presents lists when multiple services match, letting users select via number input for precision.' },
-      { emoji: '🌐', title: 'Multilingual Input', description: 'Supports context-aware queries and multilingual input to improve usability for all Nepali citizens.' },
+      { title: 'Intent Recognition', description: 'Matches user queries through keyword, partial, and fuzzy matching to handle varied phrasing naturally.' },
+      { title: 'Dynamic Service Response', description: 'Retrieves info from Ministries → Offices → Services → Documents hierarchy, including fees and requirements.' },
+      { title: 'Conversation History', description: 'Saves chat history in SQLite for fast access and JSON for backups, users can revisit or delete chats anytime.' },
+      { title: 'Office Hour Awareness', description: 'Checks real-time day and time to answer questions about office availability, including special closures.' },
+      { title: 'Numbered Options', description: 'Presents lists when multiple services match, letting users select via number input for precision.' },
+      { title: 'Multilingual Input', description: 'Supports context-aware queries and multilingual input to improve usability for all Nepali citizens.' },
     ],
     tools: ['C++', 'Qt 6.5', 'Qt Creator', 'PostgreSQL', 'SQLite', 'JSON', 'Tesseract OCR', 'VS Code', 'GitHub'],
     conclusion: `ई-Badapatra demonstrates how a simple, offline desktop tool can meaningfully reduce friction between citizens and government services in Nepal. The chatbot accurately matches queries, retrieves real-time data from a PostgreSQL database, and presents results through an engaging interface with typing animations and sidebar navigation. This project later evolved into ई-Badapatra v2, which won 2nd Runner-Up at IT Meet 2026's Idea Pitching competition,  validating its real-world impact.`,
@@ -89,7 +89,7 @@ const caseStudies: Record<string, CaseStudyData> = {
     category: 'AI/ML / Mobile App',
     year: '2026',
     role: 'Co-Developer',
-    team: ['Aayush K.C.', 'Anurat Niraula', 'Anwesh Humagain', 'Dalton Khatri', 'Himesh Bhandari'],
+    team: ['Dalton Khatri', 'Aayush K.C.', 'Anurat Niraula', 'Anwesh Humagain', 'Himesh Bhandari'],
     tech: ['Flutter', 'Dart', 'Firebase', 'FastAPI', 'Python', 'GPT-Neo 125M'],
     github: 'https://github.com/Dalton-Khatri/Freud',
     report: '/assets/Freud.pdf',
@@ -104,7 +104,6 @@ const caseStudies: Record<string, CaseStudyData> = {
       '/assets/freud_6.png',
       '/assets/freud_7.png',
       '/assets/freud_8.png',
-      
     ],
     abstract: `Mental health problems are increasing rapidly worldwide, yet many people still lack access to proper support. Freud is a mobile application developed to provide basic mental health support using AI, specifically designed for middle-class individuals who cannot afford professional therapy, or those who feel uncomfortable opening up to others. The app uses a fine-tuned GPT-Neo 125M model to understand user input and respond in a supportive, empathetic manner, while maintaining strong privacy through automatic 90-day data deletion.`,
     objectives: [
@@ -130,12 +129,12 @@ const caseStudies: Record<string, CaseStudyData> = {
       },
     ],
     features: [
-      { emoji: '🤖', title: 'Fine-Tuned GPT-Neo 125M', description: 'Fine-tuned on 11,139 mental health conversation samples across 80 emotional intent categories including sadness, anxiety, crisis, and meditation.' },
-      { emoji: '🔒', title: '90-Day Auto-Delete', description: 'All conversation data automatically purged after 90 days via Firebase TTL privacy is built-in, not optional.' },
-      { emoji: '🚨', title: 'Crisis Detection', description: 'Keyword-based safety layer detects distress signals and appends helpline resources in responses.' },
-      { emoji: '☁️', title: 'FastAPI + HuggingFace', description: 'Backend deployed on Hugging Face Spaces via FastAPI free cloud hosting with 24/7 availability.' },
-      { emoji: '📱', title: 'Flutter Mobile App', description: 'Full-featured Flutter app with real-time chat, conversation management, mood tracking, and calming purple UI.' },
-      { emoji: '🛡️', title: 'Firebase Security', description: 'Firestore security rules enforce user data isolation, users can only ever access their own conversations.' },
+      { title: 'Fine-Tuned GPT-Neo 125M', description: 'Fine-tuned on 11,139 mental health conversation samples across 80 emotional intent categories including sadness, anxiety, crisis, and meditation.' },
+      { title: '90-Day Auto-Delete', description: 'All conversation data automatically purged after 90 days via Firebase TTL privacy is built-in, not optional.' },
+      { title: 'Crisis Detection', description: 'Keyword-based safety layer detects distress signals and appends helpline resources in responses.' },
+      { title: 'FastAPI + HuggingFace', description: 'Backend deployed on Hugging Face Spaces via FastAPI free cloud hosting with 24/7 availability.' },
+      { title: 'Flutter Mobile App', description: 'Full-featured Flutter app with real-time chat, conversation management, mood tracking, and calming purple UI.' },
+      { title: 'Firebase Security', description: 'Firestore security rules enforce user data isolation, users can only ever access their own conversations.' },
     ],
     tools: ['Flutter', 'Dart', 'Firebase Firestore', 'Firebase Auth', 'FastAPI', 'Python', 'GPT-Neo 125M', 'Hugging Face', 'Kaggle P100 GPU', 'Android Studio', 'VS Code'],
     conclusion: `Freud successfully demonstrates the feasibility of building an accessible, privacy-focused AI chatbot for emotional support using open-source tools and limited resources. The team fine-tuned GPT-Neo 125M on mental health conversation data, deployed it via FastAPI on Hugging Face Spaces, and integrated it into a full-featured Flutter app with Firebase backend, all within a 3-month timeline. Training loss dropped steadily from 3.2 to 0.6 across 3 epochs with minimal gap between training and validation curves, confirming successful fine-tuning without overfitting.`,
@@ -188,12 +187,12 @@ const caseStudies: Record<string, CaseStudyData> = {
       },
     ],
     features: [
-      { emoji: '💜', title: 'Friend Profiles', description: 'Add friends with a camera photo or emoji avatar. Edit name, photo, and avatar anytime. Duplicate name guard prevents confusion.' },
-      { emoji: '📊', title: 'Live Balance Dashboard', description: 'Green = they owe you. Red = you owe them. Updates instantly without flicker via Firestore stream subscriptions.' },
-      { emoji: '💸', title: 'Transaction Logging', description: 'Log I Gave / I Took with reason, optional note, date, and up to 3 decimal precision. Sorted newest first, active above settled.' },
-      { emoji: '✅', title: 'Settle & Unsettle', description: 'Settle individual transactions or settle everything with a long press. Unsettling moves a transaction back to active, full flexibility.' },
-      { emoji: '⭐', title: 'Starred Transactions', description: 'Star any transaction to mark it important. All starred transactions across all friends visible in the Analysis screen.' },
-      { emoji: '📄', title: 'PDF Export', description: 'Two modes: per-friend active transactions with summary, or full report across all friends with date range filter and grand total.' },
+      { title: 'Friend Profiles', description: 'Add friends with a camera photo or emoji avatar. Edit name, photo, and avatar anytime. Duplicate name guard prevents confusion.' },
+      { title: 'Live Balance Dashboard', description: 'Green = they owe you. Red = you owe them. Updates instantly without flicker via Firestore stream subscriptions.' },
+      { title: 'Transaction Logging', description: 'Log I Gave / I Took with reason, optional note, date, and up to 3 decimal precision. Sorted newest first, active above settled.' },
+      { title: 'Settle & Unsettle', description: 'Settle individual transactions or settle everything with a long press. Unsettling moves a transaction back to active, full flexibility.' },
+      { title: 'Starred Transactions', description: 'Star any transaction to mark it important. All starred transactions across all friends visible in the Analysis screen.' },
+      { title: 'PDF Export', description: 'Two modes: per-friend active transactions with summary, or full report across all friends with date range filter and grand total.' },
     ],
     tools: ['Flutter 3.0+', 'Dart', 'Firebase Firestore', 'Firebase Auth', 'pdf (dart)', 'share_plus', 'image_picker', 'flutter_animate', 'google_fonts', 'Android Studio', 'VS Code'],
     conclusion: `The informal lending culture in Nepal, where "I'll pay you back" is said dozens of times a week, needed a tool this simple. By combining Flutter's UI power with Firebase's real-time capabilities, LenDen turned a frustrating social problem into a clean, shareable, always-in-your-pocket solution. Every decision, from the glassmorphism UI to the in-memory sorting strategy, was made to keep the experience fast and the codebase maintainable.`,
@@ -207,7 +206,7 @@ const caseStudies: Record<string, CaseStudyData> = {
     category: 'GIS / Web App',
     year: '2026',
     role: 'Co-Developer',
-    team: ['Abhyudaya Pokhrel', 'Dalton Khatri', 'Sahaj Wagle', 'Saksham Dallakoti'],
+    team: ['Dalton Khatri', 'Abhyudaya Pokhrel', 'Sahaj Wagle', 'Saksham Dallakoti'],
     tech: ['Leaflet.js', 'Node.js', 'Express', 'OSRM', 'Python', 'VAPID Web Push'],
     github: 'https://github.com/Dalton-Khatri/RiskMapper',
     report: null,
@@ -248,15 +247,165 @@ const caseStudies: Record<string, CaseStudyData> = {
       },
     ],
     features: [
-      { emoji: '🗺️', title: 'Interactive Risk Map', description: 'Color-coded GeoJSON ward polygons on Leaflet with real administrative boundaries, hover effects, and risk-proportional fill opacity across all 32 KMC wards.' },
-      { emoji: '🔗', title: 'BFS Cascade Simulation', description: 'Click any ward to visualize damage spreading to neighbors, staggered animation with probability-scaled circles, connecting lines, and detailed info panels.' },
-      { emoji: '🛣️', title: 'OSRM Evacuation Routes', description: 'Google Maps-style blue polyline walking routes to nearest open spaces, scored by composite distance + corridor risk for the safest-fastest path.' },
-      { emoji: '🔔', title: 'Push Notifications', description: 'VAPID Web Push alerts for M≥4.5 earthquakes within 500km of Kathmandu, with service worker background reception and auto-evacuation on click.' },
-      { emoji: '📊', title: 'Real-Time Stats Panel', description: 'Live summary dashboard showing threat counts (2 Critical, 23 High, 7 Moderate), shelter capacity, and active ward statistics.' },
-      { emoji: '📍', title: 'Personal Evacuation Finder', description: 'GPS-based nearest open space finder with turn-by-turn directions, Overpass API park queries, and 85% distance / 15% risk composite scoring.' },
+      { title: 'Interactive Risk Map', description: 'Color-coded GeoJSON ward polygons on Leaflet with real administrative boundaries, hover effects, and risk-proportional fill opacity across all 32 KMC wards.' },
+      { title: 'BFS Cascade Simulation', description: 'Click any ward to visualize damage spreading to neighbors, staggered animation with probability-scaled circles, connecting lines, and detailed info panels.' },
+      { title: 'OSRM Evacuation Routes', description: 'Google Maps-style blue polyline walking routes to nearest open spaces, scored by composite distance + corridor risk for the safest-fastest path.' },
+      { title: 'Push Notifications', description: 'VAPID Web Push alerts for M≥4.5 earthquakes within 500km of Kathmandu, with service worker background reception and auto-evacuation on click.' },
+      { title: 'Real-Time Stats Panel', description: 'Live summary dashboard showing threat counts (2 Critical, 23 High, 7 Moderate), shelter capacity, and active ward statistics.' },
+      { title: 'Personal Evacuation Finder', description: 'GPS-based nearest open space finder with turn-by-turn directions, Overpass API park queries, and 85% distance / 15% risk composite scoring.' },
     ],
     tools: ['HTML', 'CSS', 'JavaScript', 'Leaflet.js', 'Node.js', 'Express.js', 'Python', 'OSRM API', 'Overpass API', 'VAPID Web Push', 'Service Workers', 'GeoJSON', 'VS Code', 'GitHub'],
     conclusion: `RiskMapper Nepal transforms raw seismic data into an actionable, visual decision-support tool for disaster management. By combining 260K real building records from the 2015 NPC survey with USGS ShakeMap PGA and Paudyal Vs30 soil research, the dashboard produces calibrated risk scores grounded in peer-reviewed methodology. The cascade simulation reveals how Kathmandu's dense urban fabric propagates damage between wards, while the OSRM-powered evacuation routing finds paths that are both short and safe. Every design decision, from pre-computing all 32 cascade scenarios in Python to using VAPID over Firebase was made to keep the tool fast, free, and deployable without proprietary dependencies.`,
+  },
+
+  'lucid': {
+    id: 'lucid',
+    title: 'Lucid',
+    subtitle: 'Speech-Based Mental Health Screening',
+    tagline: 'A private, voice-first check-in that listens to what you say and how you say it.',
+    category: 'AI/ML / Full-Stack Web App',
+    year: '2026',
+    role: 'Co-Developer',
+    team: ['Dalton Khatri', 'Abhyudaya Pokhrel', 'Sahaj Wagle', 'Saksham Dallakoti'],
+    tech: ['React', 'Node.js', 'FastAPI', 'PostgreSQL', 'MentalBERT', 'Wav2Vec2', 'Whisper'],
+    github: 'https://github.com/Dalton-Khatri/TODO', // TODO
+    report: '/assets/Lucid.pdf', // TODO: confirm filename
+    apk: null,
+    coverImage: '/assets/Lucid.png', // TODO
+    slides: [],
+    abstract: `Depression, anxiety and chronic stress affect a huge number of people, and many of them never get screened because clinics are scarce and talking about mental health still carries stigma. Most automated screening tools also look at just one signal, either what a person writes or how they sound. Lucid uses both. Whisper turns the user's speech into text, and a fine-tuned two-head MentalBERT model predicts the likely condition (Normal, Anxiety, Depression, Stress or Suicidal) along with its probable cause. At the same time, Wav2Vec2 pulls out vocal features from the audio. Text and audio features are each compressed by their own small network and then combined in a late-fusion layer to estimate depression risk. All of this sits inside a full-stack web app built with React, Express, FastAPI and PostgreSQL.`,
+    objectives: [
+      {
+        number: '01',
+        title: 'Reliable Speech-to-Text',
+        description: "Use OpenAI Whisper to transcribe what users say, including the WebM/Opus recordings that browsers produce.",
+      },
+      {
+        number: '02',
+        title: 'One Model, Two Predictions',
+        description: 'Fine-tune a single shared MentalBERT backbone so it can predict both the main condition and the likely trigger from the same transcript.',
+      },
+      {
+        number: '03',
+        title: 'Text and Voice Together',
+        description: 'Extract acoustic features with Wav2Vec2 and fuse them with the text features to improve binary depression screening.',
+      },
+      {
+        number: '04',
+        title: 'A Secure, Usable App',
+        description: 'Wrap the models in a web application with JWT authentication, email verification, history tracking and weekly insights.',
+      },
+    ],
+    features: [
+      { title: 'Quick Voice Screening', description: 'A short voice check-in returns a condition and cause prediction, along with the full score for every class.' },
+      { title: 'Guided 5-Question Reflection', description: 'A session modeled on PHQ-8. The first answer is sorted into one of eight categories, and that decides which question comes next.' },
+      { title: 'Shared Two-Head Model', description: 'One MentalBERT backbone serves both the condition head and the cause head, which cuts the memory footprint by roughly half.' },
+      { title: 'Weekly Trends', description: 'Rolling 7-day summaries show whether things are improving, stable or getting worse, and log an alert when a threshold is crossed.' },
+      { title: 'Wellness Activities', description: 'Breathing exercises (4-7-8 and Box Breathing) and grounding exercises (5-4-3-2-1, Body Scan and a Gratitude Log).' },
+      { title: 'Secure Accounts', description: 'Passwords are hashed with bcrypt, sign-up uses a 6-digit email code, sessions run on JWT, and there is a full password reset flow.' },
+    ],
+    tools: ['React 19', 'Vite', 'Node.js', 'Express', 'FastAPI', 'Python', 'PyTorch', 'PostgreSQL', 'Prisma ORM', 'MentalBERT', 'Wav2Vec2', 'OpenAI Whisper', 'FFmpeg', 'Kaggle GPU', 'VS Code', 'GitHub'],
+    conclusion: `Lucid shows that transfer learning with pre-trained models like MentalBERT and Wav2Vec2, plus a modular late-fusion design, can work even when clinical datasets are small. The text condition classifier reached a Macro F1 of 0.827 (85.15% accuracy), and the joint two-head model reached 0.604 Macro F1 on cause prediction. For participant-level depression screening (N = 56, E-DAIC), the multimodal fusion model hit 69.64% accuracy and had higher sensitivity (0.706) than either the text-only or audio-only branch. There are real limitations: the depression dataset is small, the Bias/Abuse cause class performs poorly, and CPU inference takes 10 to 15 seconds. Lucid is meant to be a screening aid, not a diagnostic tool.`,
+  },
+
+  'bazaardb': {
+    id: 'bazaardb',
+    title: 'BazaarDB',
+    subtitle: 'Grocery & Distributor Management System',
+    tagline: 'One shared database that connects grocery stores and their suppliers, from the shelf to the purchase order.',
+    category: 'Database / Web App',
+    year: '2026',
+    role: 'Co-Developer',
+    team: ['Dalton Khatri', 'Abhyudaya Pokhrel', 'Sahaj Wagle', 'Saksham Dallakoti'],
+    tech: ['PostgreSQL', 'Prisma ORM', 'Node.js', 'Express', 'JavaScript'],
+    github: 'https://github.com/Dalton-Khatri/TODO', // TODO
+    report: '/assets/BazaarDB.pdf', // TODO: confirm filename
+    apk: null,
+    coverImage: '/assets/BazaarDB.png', // TODO
+    slides: [],
+    abstract: `A lot of grocery stores in Nepal still run on paper or on spreadsheets that don't talk to each other. Inventory, sales, supplier orders and payments live in different places, so shortages and expired goods often go unnoticed until it's too late. BazaarDB is our COMP 232 DBMS mini project, built to fix that. It models the grocery supply chain in one shared PostgreSQL database and gives each side its own portal. Store staff handle sales, inventory, alerts, customers, loyalty points and supply orders. Suppliers manage their product catalogues, respond to orders and track revenue. The focus of the project is the database itself: a 13-entity ER model normalized to BCNF, weak entities with composite keys, ACID transactions, row-level locking, indexes and reporting queries.`,
+    objectives: [
+      {
+        number: '01',
+        title: 'A Properly Normalized Schema',
+        description: 'Model the grocery supply chain with 13 entities, including weak entities and an associative inventory table, and normalize it to BCNF.',
+      },
+      {
+        number: '02',
+        title: 'Two Portals, One Source of Truth',
+        description: 'Let store staff and suppliers work on the same data, covering sales, inventory, supply orders, payments and reports.',
+      },
+      {
+        number: '03',
+        title: 'Let the Database Enforce the Rules',
+        description: 'Protect business rules with primary and foreign keys, UNIQUE and CHECK constraints, and multi-step ACID transactions.',
+      },
+      {
+        number: '04',
+        title: 'Reports People Can Use',
+        description: 'Produce low-stock, expiry, daily sales, top-selling product, pending payment and supplier revenue reports using SQL joins and aggregation.',
+      },
+    ],
+    features: [
+      { title: 'All-or-Nothing Sales', description: 'Recording a sale checks stock, creates the sale, adds the items, updates inventory and awards loyalty points in one transaction. If any step fails, everything rolls back.' },
+      { title: 'Low Stock and Expiry Alerts', description: 'Reorder-level alerts plus expiry tracking for each batch, so products close to their date are flagged early.' },
+      { title: 'Supply Order Lifecycle', description: 'Stores place orders and suppliers confirm, reject or deliver them. A delivery updates inventory and creates the expiry batches automatically.' },
+      { title: 'Customer Loyalty Points', description: 'Register customers, look them up by phone number and award points after each sale. A CHECK constraint keeps the balance from going negative.' },
+      { title: 'Safe Under Concurrency', description: 'PostgreSQL row-level locking stops two cashiers from selling the last unit of the same product at the same moment.' },
+      { title: 'Role-Based Access', description: 'Session-based login with bcrypt hashing, and separate permissions for stores and suppliers.' },
+    ],
+    tools: ['PostgreSQL', 'Prisma ORM', 'Node.js', 'Express.js', 'HTML', 'CSS', 'JavaScript', 'bcrypt', 'Express Session', 'VS Code', 'GitHub'],
+    conclusion: `BazaarDB is a complete database-centered grocery management system built on PostgreSQL. BCNF normalization, integrity constraints, transactions and indexed reporting queries keep stores and suppliers working from a single consistent record. The next steps we have in mind are SQL views and stored procedures, triggers that update inventory and expiry automatically, barcode scanning, and scheduled jobs for expiry monitoring and reports.`,
+  },
+
+  'ids': {
+    id: 'ids',
+    title: 'AI-Driven IDS',
+    subtitle: 'Intrusion Detection for Banking Networks',
+    tagline: 'Five cooperating agents that only raise the alarm when packet, flow and behavior signals agree.',
+    category: 'AI/ML / Cybersecurity',
+    year: '2026',
+    role: 'Co-Developer',
+    team: ['Dalton Khatri', 'Sushant Sharma', 'Sanchit Baral', 'Ashutosh Pokhrel', 'Pratik Dhungana'],
+    tech: ['Python', 'scikit-learn', 'XGBoost', 'Isolation Forest', 'Pandas'],
+    github: 'https://github.com/Dalton-Khatri/TODO', // TODO
+    report: '/assets/IDS.pdf', // TODO: confirm filename
+    apk: null,
+    coverImage: '', // TODO: no image yet, the cover section hides itself when this is empty
+    slides: [], // TODO: the screenshots section hides itself when this is empty
+    abstract: `We built this for the Global IME Bank AI/ML Hackathon 2026 (Track D, Cybersecurity). It is a network intrusion detection system for a Nepali commercial bank whose network spans Core Banking, SWIFT, ATM, Workstation and DMZ segments. The system is a pipeline of five agents. The Packet Agent uses JA3 TLS fingerprinting with a Random Forest. The Flow Agent combines XGBoost with an Isolation Forest. The Behavior Agent uses an Isolation Forest, banking-specific rules and a Windows forensic analyzer. Each of the three scores activity on its own. A Correlation Agent then fuses their scores using gated fusion, segment amplification and a co-occurrence boost, and a Response Agent turns the result into tiered alerts and submission files. Everything runs on CPU hardware and keeps data on-premises, which matters for Nepal Rastra Bank's data residency rules.`,
+    objectives: [
+      {
+        number: '01',
+        title: 'Look at the Traffic From Several Angles',
+        description: 'Score packet, flow and behavior data independently, so an attack that looks normal from one angle can still be caught from another.',
+      },
+      {
+        number: '02',
+        title: 'Cut Down False Alarms',
+        description: 'Ask for agreement between agents before escalating, which reduces alert fatigue compared with single-source detection.',
+      },
+      {
+        number: '03',
+        title: 'Build in Banking Knowledge',
+        description: 'Encode domain rules for SWIFT, Pumori core banking and ATM traffic, including a SWIFT query-burst check and a kill-chain search.',
+      },
+      {
+        number: '04',
+        title: 'Stay On-Premises and CPU-Only',
+        description: 'Avoid GPU-dependent models so the whole system can run inside a Nepali bank data center and respect NRB data residency rules.',
+      },
+    ],
+    features: [
+      { title: 'JA3 TLS Fingerprinting', description: 'Flags never-seen, rare or known command-and-control JA3 hashes, which gives some visibility into encrypted traffic.' },
+      { title: 'Flow Ensemble', description: 'A calibrated XGBoost model (70%) handles known attacks, while an Isolation Forest (30%) looks for zero-day anomalies.' },
+      { title: 'Behavior Analytics', description: 'ML scores are blended with banking rules and 12 Windows attacker fingerprints, then aggregated per source IP with an evidence threshold.' },
+      { title: 'Gated Fusion', description: 'A sigmoid gate blends the Flow and Behavior scores with Packet as a smaller signal, followed by segment amplification and a co-occurrence boost.' },
+      { title: 'Kill-Chain Detection', description: 'A graph search looks for the lateral-movement path WS-KTM to SRV-DC to SRV-SQL to the SWIFT gateway.' },
+      { title: 'Tiered Response', description: 'Fixed severity tiers, a honeypot override, a SWIFT tampering shortlist and BLOCK / ALERT / NORMAL decisions.' },
+    ],
+    tools: ['Python 3.11', 'scikit-learn', 'XGBoost', 'Isolation Forest', 'Random Forest', 'Pandas', 'NumPy', 'NetworkX', 'JA3', 'MITRE ATT&CK', 'Zeek / Suricata data', 'VS Code', 'GitHub'],
+    conclusion: `On the 400,000 labeled flows from the hackathon dataset, the full pipeline reached an AUROC of 0.9348 and detected 92.83% of attacks at a 9.07% false-positive rate, inside our 10% target. It also caught all 646 SWIFT tampering incidents. Precision is low at 16%, but that is expected when attacks make up only about 1.8% of all flows. It is the reason the design leans on agreement between agents and on tiered severity, so the alerts stay manageable for an analyst. The fusion step is hand-tuned on purpose, so it stays explainable instead of becoming a learned black box.`,
   },
 };
 
@@ -449,25 +598,27 @@ export default function CaseStudy() {
         </div>
       </motion.div>
 
-      {/* ── COVER IMAGE ── */}
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.2 }}
-        className="rounded-[2.5rem] overflow-hidden border border-outline-variant aspect-[16/7] relative"
-      >
-        <img
-          src={data.coverImage}
-          alt={data.title}
-          className="w-full h-full object-cover"
-          onError={(e) => {
-            const el = e.currentTarget as HTMLImageElement;
-            el.parentElement!.classList.add('bg-surface-low', 'flex', 'items-center', 'justify-center');
-            el.style.display = 'none';
-          }}
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
-      </motion.div>
+      {/* ── COVER IMAGE (hidden when there is no cover) ── */}
+      {data.coverImage && (
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.2 }}
+          className="rounded-[2.5rem] overflow-hidden border border-outline-variant aspect-[16/7] relative"
+        >
+          <img
+            src={data.coverImage}
+            alt={data.title}
+            className="w-full h-full object-cover"
+            onError={(e) => {
+              const el = e.currentTarget as HTMLImageElement;
+              el.parentElement!.classList.add('bg-surface-low', 'flex', 'items-center', 'justify-center');
+              el.style.display = 'none';
+            }}
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
+        </motion.div>
+      )}
 
       {/* ── META STRIP ── */}
       <motion.div
@@ -544,16 +695,18 @@ export default function CaseStudy() {
         </div>
       </motion.section>
 
-      {/* ── SLIDESHOW ── */}
-      <motion.section
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.45 }}
-        className="space-y-8"
-      >
-        <h2 className="text-3xl font-extrabold text-on-surface font-headline">Screenshots</h2>
-        <Slideshow slides={data.slides} title={data.title} />
-      </motion.section>
+      {/* ── SLIDESHOW (hidden when there are no screenshots) ── */}
+      {data.slides.length > 0 && (
+        <motion.section
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.45 }}
+          className="space-y-8"
+        >
+          <h2 className="text-3xl font-extrabold text-on-surface font-headline">Screenshots</h2>
+          <Slideshow slides={data.slides} title={data.title} />
+        </motion.section>
+      )}
 
       {/* ── TOOLS ── */}
       <motion.section
