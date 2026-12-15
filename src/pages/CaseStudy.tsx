@@ -268,10 +268,10 @@ const caseStudies: Record<string, CaseStudyData> = {
     role: 'Co-Developer',
     team: ['Dalton Khatri', 'Abhyudaya Pokhrel', 'Sahaj Wagle', 'Saksham Dallakoti'],
     tech: ['React', 'Node.js', 'FastAPI', 'PostgreSQL', 'MentalBERT', 'Wav2Vec2', 'Whisper'],
-    github: 'https://github.com/Dalton-Khatri/TODO', // TODO
-    report: '/assets/Lucid.pdf', // TODO: confirm filename
+    github: 'https://github.com/Dalton-Khatri/Lucid', 
+    report: '/assets/Lucid.pdf', 
     apk: null,
-    coverImage: '/assets/Lucid.png', // TODO
+    coverImage: '/assets/Lucid.png', 
     slides: [],
     abstract: `Depression, anxiety and chronic stress affect a huge number of people, and many of them never get screened because clinics are scarce and talking about mental health still carries stigma. Most automated screening tools also look at just one signal, either what a person writes or how they sound. Lucid uses both. Whisper turns the user's speech into text, and a fine-tuned two-head MentalBERT model predicts the likely condition (Normal, Anxiety, Depression, Stress or Suicidal) along with its probable cause. At the same time, Wav2Vec2 pulls out vocal features from the audio. Text and audio features are each compressed by their own small network and then combined in a late-fusion layer to estimate depression risk. All of this sits inside a full-stack web app built with React, Express, FastAPI and PostgreSQL.`,
     objectives: [
@@ -318,10 +318,10 @@ const caseStudies: Record<string, CaseStudyData> = {
     role: 'Co-Developer',
     team: ['Dalton Khatri', 'Abhyudaya Pokhrel', 'Sahaj Wagle', 'Saksham Dallakoti'],
     tech: ['PostgreSQL', 'Prisma ORM', 'Node.js', 'Express', 'JavaScript'],
-    github: 'https://github.com/Dalton-Khatri/TODO', // TODO
-    report: '/assets/BazaarDB.pdf', // TODO: confirm filename
+    github: 'https://github.com/Dalton-Khatri/BazaarDB', // TODO
+    report: '/assets/BazaarDB.pdf', 
     apk: null,
-    coverImage: '/assets/BazaarDB.png', // TODO
+    coverImage: '/assets/BazaarDB.png', 
     slides: [],
     abstract: `A lot of grocery stores in Nepal still run on paper or on spreadsheets that don't talk to each other. Inventory, sales, supplier orders and payments live in different places, so shortages and expired goods often go unnoticed until it's too late. BazaarDB is our COMP 232 DBMS mini project, built to fix that. It models the grocery supply chain in one shared PostgreSQL database and gives each side its own portal. Store staff handle sales, inventory, alerts, customers, loyalty points and supply orders. Suppliers manage their product catalogues, respond to orders and track revenue. The focus of the project is the database itself: a 13-entity ER model normalized to BCNF, weak entities with composite keys, ACID transactions, row-level locking, indexes and reporting queries.`,
     objectives: [
@@ -368,10 +368,10 @@ const caseStudies: Record<string, CaseStudyData> = {
     role: 'Co-Developer',
     team: ['Dalton Khatri', 'Sushant Sharma', 'Sanchit Baral', 'Ashutosh Pokhrel', 'Pratik Dhungana'],
     tech: ['Python', 'scikit-learn', 'XGBoost', 'Isolation Forest', 'Pandas'],
-    github: 'https://github.com/Dalton-Khatri/TODO', // TODO
+    github: 'https://github.com/Dalton-Khatri/AI-Driven-Intrusion-Detection-System', // TODO
     report: '/assets/IDS.pdf', // TODO: confirm filename
     apk: null,
-    coverImage: '', // TODO: no image yet, the cover section hides itself when this is empty
+    coverImage: '/assets/IDS.jpeg', // TODO: no image yet, the cover section hides itself when this is empty
     slides: [], // TODO: the screenshots section hides itself when this is empty
     abstract: `We built this for the Global IME Bank AI/ML Hackathon 2026 (Track D, Cybersecurity). It is a network intrusion detection system for a Nepali commercial bank whose network spans Core Banking, SWIFT, ATM, Workstation and DMZ segments. The system is a pipeline of five agents. The Packet Agent uses JA3 TLS fingerprinting with a Random Forest. The Flow Agent combines XGBoost with an Isolation Forest. The Behavior Agent uses an Isolation Forest, banking-specific rules and a Windows forensic analyzer. Each of the three scores activity on its own. A Correlation Agent then fuses their scores using gated fusion, segment amplification and a co-occurrence boost, and a Response Agent turns the result into tiered alerts and submission files. Everything runs on CPU hardware and keeps data on-premises, which matters for Nepal Rastra Bank's data residency rules.`,
     objectives: [
