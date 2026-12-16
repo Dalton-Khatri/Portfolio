@@ -67,7 +67,7 @@ export default function Experience() {
                     Executive Member
                   </span>
                   <span className="px-3 py-1 bg-surface-variant text-on-surface-variant text-[10px] font-bold rounded-full uppercase tracking-widest">
-                    Nov 2025 — Present
+                    Nov 2025 — Nov 2026
                   </span>
                 </div>
 
