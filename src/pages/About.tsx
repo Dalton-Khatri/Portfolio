@@ -273,6 +273,71 @@ export default function About() {
 
           <div className="space-y-8">
 
+            {/* ── Achievement 0 — GIBL AI/ML Hackathon 2026 (newest) ── */}
+            <div className="group relative bg-surface-low rounded-[2.5rem] border border-outline-variant hover:border-primary/30 overflow-hidden transition-all duration-500 flex flex-col lg:flex-row-reverse">
+              <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-primary to-transparent opacity-0 group-hover:opacity-80 transition-opacity duration-500" />
+
+              {/* Photo — right (mirrored) */}
+              <div
+                className="lg:w-2/5 aspect-[4/3] lg:aspect-auto relative shrink-0 overflow-hidden cursor-pointer"
+                onClick={() => openLightbox('/assets/GIBL2.JPG', 'GIBL AI/ML Hackathon 2026 - Finalist')}
+              >
+                <img
+                  src="/assets/GIBL2.JPG"
+                  alt="GIBL AI/ML Hackathon 2026"
+                  className="w-full h-full object-cover transition-all duration-700 group-hover:scale-105"
+                  onError={(e) => {
+                    const el = e.currentTarget as HTMLImageElement;
+                    el.style.display = 'none';
+                    el.parentElement!.classList.add('bg-surface-high', 'flex', 'items-center', 'justify-center', 'min-h-[200px]');
+                    el.parentElement!.innerHTML = `<span class="text-on-surface-variant text-xs font-mono p-6">GIBL2.JPG</span>`;
+                  }}
+                />
+                <div className="absolute inset-0 bg-gradient-to-l from-transparent to-surface-low opacity-0 lg:opacity-60" />
+              </div>
+
+              {/* Content — left (mirrored) */}
+              <div className="flex-1 p-8 lg:p-10 flex flex-col justify-center">
+                <div className="flex flex-wrap items-center gap-2 mb-5">
+                  <span className="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full uppercase tracking-widest border border-primary/20">
+                    🏅 National Finalist
+                  </span>
+                  <span className="px-3 py-1 bg-surface-variant text-on-surface-variant text-[10px] font-bold rounded-full uppercase tracking-widest">
+                    GIBL AI/ML Hackathon 2026
+                  </span>
+                  <span className="ml-auto text-xs text-on-surface-variant font-mono">Jul 3–5, 2026</span>
+                </div>
+
+                <h3 className="text-2xl font-extrabold text-on-surface font-headline mb-1 group-hover:text-primary transition-colors duration-300">
+                  Finalist — Sentinels of the Network
+                </h3>
+                <p className="text-primary text-xs font-bold uppercase tracking-widest mb-4">
+                  Track D · Park Village Resort, Budhanilkantha, Kathmandu
+                </p>
+
+                <p className="text-on-surface-variant text-sm leading-relaxed mb-6">
+                  Our team was selected as a finalist from teams across Nepal at the{' '}
+                  <span className="text-on-surface font-semibold">Global IME AI/ML Hackathon 2026</span>, organized
+                  by Global IME Bank Limited. In Track D we built a{' '}
+                  <span className="text-primary font-semibold">multi-agent intrusion detection system</span> for a
+                  banking network. We worked with a dataset of more than{' '}
+                  <span className="text-primary font-semibold">1.5 million records</span>, including real GIBL
+                  transactions, user behavior, network flow and Windows event data, to find threats like
+                  command-and-control beaconing, lateral movement and SWIFT-related anomalies. Machine learning
+                  models and security rules score each alert, with thresholds tuned to keep the false-positive
+                  rate at 10% or below.
+                </p>
+
+                <div className="flex flex-wrap gap-2">
+                  {['Cybersecurity', 'Multi-Agent IDS', '1.5M+ Records', 'Team of 5'].map(tag => (
+                    <span key={tag} className="px-3 py-1 bg-surface-high text-on-surface-variant text-xs font-medium rounded-xl border border-outline-variant">
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
+
             {/* ── Achievement 1 — IT Meet 2026 ── */}
             <div className="group relative bg-surface-low rounded-[2.5rem] border border-outline-variant hover:border-primary/30 overflow-hidden transition-all duration-500 flex flex-col lg:flex-row">
               <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-primary to-transparent opacity-0 group-hover:opacity-80 transition-opacity duration-500" />
