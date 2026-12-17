@@ -305,7 +305,7 @@ export default function About() {
                   <span className="px-3 py-1 bg-surface-variant text-on-surface-variant text-[10px] font-bold rounded-full uppercase tracking-widest">
                     GIBL AI/ML Hackathon 2026
                   </span>
-                  <span className="ml-auto text-xs text-on-surface-variant font-mono">Jul 3–5, 2026</span>
+                  <span className="ml-auto text-xs text-on-surface-variant font-mono">Jul 3-5, 2026</span>
                 </div>
 
                 <h3 className="text-2xl font-extrabold text-on-surface font-headline mb-1 group-hover:text-primary transition-colors duration-300">
@@ -345,7 +345,7 @@ export default function About() {
               {/* Photo — left */}
               <div
                 className="lg:w-2/5 aspect-[4/3] lg:aspect-auto relative shrink-0 overflow-hidden cursor-pointer"
-                onClick={() => openLightbox('/assets/ideapitching.jpg', 'IT Meet 2026 — Idea Pitching')}
+                onClick={() => openLightbox('/assets/ideapitching.jpg', 'IT Meet 2026 - Idea Pitching')}
               >
                 <img
                   src="/assets/ideapitching.jpg"
@@ -374,7 +374,7 @@ export default function About() {
                 </div>
 
                 <h3 className="text-2xl font-extrabold text-on-surface font-headline mb-1 group-hover:text-primary transition-colors duration-300">
-                  Idea Pitching — IT Meet 2026
+                  Idea Pitching - IT Meet 2026
                 </h3>
                 <p className="text-primary text-xs font-bold uppercase tracking-widest mb-4">Kathmandu, Nepal</p>
 
