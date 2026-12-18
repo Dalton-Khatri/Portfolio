@@ -125,7 +125,23 @@ export default function Home() {
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <ProjectCard
+            title="Lucid"
+            tags={["AI/ML", "Web App"]}
+            description="A voice-based mental health screening app. It combines Whisper transcripts, a fine-tuned MentalBERT model and Wav2Vec2 voice features to estimate depression risk."
+            image="/assets/Lucid.png"
+            github="https://github.com/Dalton-Khatri/Lucid"
+            caseStudyId="lucid"
+          />
+          <ProjectCard
+            title="AI-Driven IDS"
+            tags={["AI/ML", "Cybersecurity"]}
+            description="A five-agent intrusion detection system for banking networks, built as a finalist entry for the GIBL AI/ML Hackathon 2026."
+            image="/assets/IDS.jpeg"
+            github="https://github.com/Dalton-Khatri/AI-Driven-Intrusion-Detection-System"
+            caseStudyId="ids"
+          />
           <ProjectCard
             title="E-Badapatra"
             tags={["C++ & Qt", "Chatbot"]}
@@ -133,14 +149,6 @@ export default function Home() {
             image="/assets/E-Badapatra.png"
             github="https://github.com/Dalton-Khatri/E-Badapatra"
             caseStudyId="e-badapatra"
-          />
-          <ProjectCard
-            title="Freud"
-            tags={["AI/ML", "Mobile App"]}
-            description="Freud - AI-powered mental health chatbot built with Flutter, Firebase, and fine-tuned GPT-Neo 125M. Provides empathetic 24/7 support with crisis detection and 90-day privacy auto-deletion. Your safe space for mental wellness."
-            image="/assets/Freud_pp.png"
-            github="https://github.com/Dalton-Khatri/Freud"
-            caseStudyId="freud"
           />
         </div>
       </motion.section>
@@ -174,7 +182,7 @@ export default function Home() {
                   Executive Member
                 </span>
                 <span className="px-3 py-1 bg-surface-variant text-on-surface-variant text-[10px] font-bold rounded-full uppercase tracking-widest">
-                  Nov 2025 - Nov 2026
+                  Nov 2025 - Present
                 </span>
               </div>
 
@@ -315,19 +323,27 @@ export default function Home() {
 
 function ProjectCard({ title, tags, description, code, image, github, caseStudyId }: { title: string, tags: string[], description: string, code?: string, image: string, github?: string, caseStudyId?: string }) {
   const navigate = useNavigate();
+  const [imgFailed, setImgFailed] = useState(!image);
   return (
-    <div className="group relative bg-surface-high rounded-3xl overflow-hidden transition-all duration-500 hover:translate-y-[-8px] border border-outline-variant/50">
+    <div className="group relative flex flex-col h-full bg-surface-high rounded-3xl overflow-hidden transition-all duration-500 hover:translate-y-[-8px] border border-outline-variant/50">
       <div className="aspect-video relative overflow-hidden">
-        <img
-          src={image}
-          alt={title}
-          className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60 group-hover:opacity-100"
-          referrerPolicy="no-referrer"
-        />
+        {imgFailed ? (
+          <div className="w-full h-full bg-surface-variant flex items-center justify-center px-4">
+            <span className="text-2xl font-extrabold font-headline text-on-surface-variant/50 text-center">{title}</span>
+          </div>
+        ) : (
+          <img
+            src={image}
+            alt={title}
+            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60 group-hover:opacity-100"
+            referrerPolicy="no-referrer"
+            onError={() => setImgFailed(true)}
+          />
+        )}
         <div className="absolute inset-0 bg-gradient-to-t from-surface-high via-transparent to-transparent opacity-80" />
       </div>
-      <div className="p-8">
-        <div className="flex gap-2 mb-4">
+      <div className="p-6 flex flex-col flex-1">
+        <div className="flex flex-wrap gap-2 mb-4">
           {tags.map(tag => (
             <span key={tag} className="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full uppercase tracking-widest border border-primary/20">
               {tag}
@@ -335,7 +351,7 @@ function ProjectCard({ title, tags, description, code, image, github, caseStudyI
           ))}
         </div>
         <h4 className="text-2xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors font-headline">{title}</h4>
-        <p className="text-on-surface-variant text-sm leading-relaxed mb-6">
+        <p className="text-on-surface-variant text-sm leading-relaxed mb-6 line-clamp-4 flex-1">
           {description}
         </p>
         <div className="flex items-center justify-between">
