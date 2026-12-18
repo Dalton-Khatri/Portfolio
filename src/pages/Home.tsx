@@ -5,9 +5,9 @@ import { Github, Instagram } from 'lucide-react';
 import { FaLinkedin } from 'react-icons/fa';
 import { useState, useRef } from 'react';
 
-const EMAILJS_SERVICE_ID = 'YOUR_SERVICE_ID';
-const EMAILJS_TEMPLATE_ID = 'YOUR_TEMPLATE_ID';
-const EMAILJS_PUBLIC_KEY = 'YOUR_PUBLIC_KEY';
+const EMAILJS_SERVICE_ID = 'service_zp3ryw4';
+const EMAILJS_TEMPLATE_ID = 'template_xx3dgog';
+const EMAILJS_PUBLIC_KEY = 'zAHwtOkf2SShD9Mmb';
 
 const container = {
   hidden: { opacity: 0 },
