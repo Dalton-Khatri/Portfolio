@@ -1,4 +1,4 @@
-import { Home, Folder, User, Briefcase, Image as ImageIcon, Mail, Moon, Sun } from 'lucide-react';
+import { Home, Folder, User, Briefcase, Image as ImageIcon, Mail, Moon, Sun, FileText } from 'lucide-react';
 import { NavLink } from 'react-router-dom';
 import { cn } from '@/src/lib/utils';
 import { Github, Instagram } from 'lucide-react';
@@ -10,6 +10,7 @@ const navItems = [
   { icon: User,      label: 'About',      path: '/about' },
   { icon: Folder,    label: 'Projects',   path: '/projects' },
   { icon: Briefcase, label: 'Experience', path: '/experience' },
+  { icon: FileText,  label: 'View CV',    path: '/cv' },
   { icon: ImageIcon, label: 'Gallery',    path: '/gallery' },
   { icon: Mail,      label: 'Contact',    path: '/contact' },
 ];
