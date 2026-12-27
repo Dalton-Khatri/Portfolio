@@ -10,9 +10,9 @@ const navItems = [
   { icon: User,      label: 'About',      path: '/about' },
   { icon: Folder,    label: 'Projects',   path: '/projects' },
   { icon: Briefcase, label: 'Experience', path: '/experience' },
-  { icon: FileText,  label: 'View CV',    path: '/cv' },
   { icon: ImageIcon, label: 'Gallery',    path: '/gallery' },
   { icon: Mail,      label: 'Contact',    path: '/contact' },
+  { icon: FileText,  label: 'View CV',    path: '/cv' },
 ];
 
 const socialLinks = [
@@ -66,7 +66,7 @@ export default function Sidebar({ onNavClick }: SidebarProps) {
       </div>
 
       {/* Nav items */}
-      <nav className="flex-1 space-y-1 mt-4">
+      <nav className="flex-1 space-y-1 mt-4 pb-4">
         {navItems.map((item) => (
           <NavLink
             key={item.path}
