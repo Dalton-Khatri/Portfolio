@@ -13,10 +13,12 @@ import Experience from './pages/Experience';
 import Gallery from './pages/Gallery';
 import Contact from './pages/Contact';
 import CV from './pages/CV';
+import Preloader from './components/Preloader';
 
 export default function App() {
   return (
     <Router>
+      <Preloader />
       <Routes>
         <Route path="/" element={<Layout />}>
           <Route index element={<Home />} />
