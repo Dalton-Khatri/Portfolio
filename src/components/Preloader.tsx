@@ -1,9 +1,18 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 
+/**
+ * Full-screen loading splash for The Emerald Archive.
+ * - Preloads your most important images so the first pages appear smoothly.
+ * - Shows once per browser session (not again when you move between pages).
+ * - Never blocks for long: minimum 1.2s, gives up waiting after 5s.
+ *
+ * Usage: render <Preloader /> once, at the top of App.tsx.
+ */
+
 // Images worth waiting for. Missing or failed files are simply skipped.
 const CRITICAL_IMAGES = [
-  '/assets/ProfilePic.jpg',
+  '/assets/pp.png',
   '/assets/KUCC.png',
   '/assets/Lucid.png',
   '/assets/IDS.jpeg',
@@ -34,6 +43,7 @@ export default function Preloader() {
   const [visible, setVisible] = useState(() => !alreadyShown());
   const [progress, setProgress] = useState(0);
   const [msgIndex, setMsgIndex] = useState(0);
+  const [imgFailed, setImgFailed] = useState(false);
 
   useEffect(() => {
     if (!visible) return;
@@ -104,7 +114,7 @@ export default function Preloader() {
           {/* soft glow behind the logo */}
           <div className="absolute w-72 h-72 rounded-full bg-primary/10 blur-3xl pointer-events-none" />
 
-          <div className="relative w-28 h-28 flex items-center justify-center">
+          <div className="relative w-32 h-32 flex items-center justify-center">
             <motion.div
               className="absolute inset-0 rounded-full border-2 border-primary/15 border-t-primary"
               animate={{ rotate: 360 }}
@@ -115,17 +125,22 @@ export default function Preloader() {
               animate={{ rotate: -360 }}
               transition={{ repeat: Infinity, duration: 2.2, ease: 'linear' }}
             />
-            <motion.span
-              className="font-headline text-3xl font-extrabold tracking-tighter text-primary"
-              animate={{ opacity: [0.6, 1, 0.6] }}
-              transition={{ repeat: Infinity, duration: 1.8, ease: 'easeInOut' }}
-            >
-              DK
-            </motion.span>
+            {imgFailed ? (
+              <span className="font-headline text-3xl font-extrabold tracking-tighter text-primary">
+                DK
+              </span>
+            ) : (
+              <img
+                src="/assets/pp.png"
+                alt="Dalton Khatri"
+                onError={() => setImgFailed(true)}
+                className="absolute inset-4 w-[calc(100%-2rem)] h-[calc(100%-2rem)] rounded-full object-cover"
+              />
+            )}
           </div>
 
           <h1 className="relative mt-8 font-headline text-xl font-bold tracking-tight">
-            The Emerald Archive
+            Dalton Khatri
           </h1>
 
           <div className="relative mt-6 w-56">
